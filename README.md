@@ -1,4 +1,4 @@
-# Blazing Chess Academy 🔥♟️ 
+# Blazing Chess Academy
 
 Website for Blazing Chess Academy, a Singapore chess coaching academy, built with Next.js 14, TypeScript, Tailwind CSS and shadcn/ui, with a validated registration form.
 
@@ -11,7 +11,7 @@ Website for Blazing Chess Academy, a Singapore chess coaching academy, built wit
 
 **Ignite Your Potential**
 
-A modern, beautiful chess academy website built with Next.js 14, featuring dark mode aesthetics with Black/Gold/Fire Orange branding.
+A chess academy website built with Next.js 14, in a dark theme with black, gold and fire-orange branding.
 
 ## What it does
 
@@ -29,31 +29,31 @@ The site presents the academy, its coaches and its programmes, and takes inquiri
 
 #### Landing Page (app/page.tsx)
 
-✅ **Hero Section**
+**Hero Section**
 - Headline: "Master the Board, Ignite the Mind"
 - Subtle dark chess pattern background
 - Call-to-Action: "Join the Academy"
-- Stats showcase (500+ students, 50+ tournaments, 15+ years)
+- Stats strip (500+ students, 50+ tournaments, 15+ years)
 
-✅ **About Section**
+**About Section**
 - Founder bio featuring Unknown Blaze
 - Professional credentials display
 - Brand story and mission
 
-✅ **Offerings Grid**
+**Offerings Grid**
 Three program cards:
 1. **School CCA Coaching** - Group training for schools
 2. **Private Mentorship** - One-on-one elite coaching
-3. **Online Blitz Tournaments** - Fast-paced competitions
+3. **Online Blitz Tournaments** - Short time-control competitions
 
 #### Registration Modal (components/registration-modal.tsx)
 
-✅ **Beautiful Dark-Themed Dialog**
+**Beautiful Dark-Themed Dialog**
 - Shadcn/UI Dialog component
 - Smooth animations and hover effects
 - Amber/Orange gradient CTAs
 
-✅ **Form Fields with Validation**
+**Form Fields with Validation**
 - Parent Name (required, 2-100 chars)
 - Student Name (required, 2-100 chars)
 - Current Elo (optional, 100-3000)
@@ -61,14 +61,14 @@ Three program cards:
 - Contact Number (required, SG format: 8 digits)
 - Additional Message (optional, max 500 chars)
 
-✅ **Singapore Phone Validation**
+**Singapore Phone Validation**
 - Must be 8 digits
 - Must start with 3, 6, 8, or 9
 - Real-time validation feedback
 
 #### Type Definitions (lib/types.ts)
 
-✅ **Core Interfaces**
+**Core Interfaces**
 ```typescript
 - Student
 - Course (with CourseType & CourseLevel enums)
@@ -84,7 +84,7 @@ Three program cards:
 
 - **School CCA** - Group coaching for schools
 - **Private Mentorship** - 1-on-1 elite training
-- **Online Blitz** - Fast-paced tournaments
+- **Online Blitz** - Short time-control tournaments
 - **Group Lessons** - Small group sessions
 
 ## Architecture
@@ -259,9 +259,9 @@ For inquiries, contact the development team.
 
 ## Credits
 
-**Built with 🔥 by Blazing Chess Academy Development Team**
+**Built by the Blazing Chess Academy development team**
 
-*Master the Board, Ignite the Mind* ♟️✨
+*Master the Board, Ignite the Mind*
 
 ## Licence
 
